@@ -20,6 +20,28 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+pdf-merger/
+├── app/
+│   ├── layout.js
+│   ├── page.js
+│   ├── globals.css
+│   ├── components/
+│   │   ├── Header.js
+│   │   ├── UploadSection.js
+│   │   ├── FileList.js
+│   │   ├── SettingsPanel.js
+│   │   ├── LoadingOverlay.js
+│   │   ├── HowToUse.js
+│   │   ├── WhyUse.js
+│   │   ├── Features.js
+│   │   └── Footer.js
+│   └── utils/
+│       └── pdfMerger.js
+├── public/
+├── package.json
+├── tailwind.config.js
+└── next.config.js
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
